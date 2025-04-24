@@ -309,7 +309,7 @@ class _HomeScreenState extends State<HomeScreen>
 
   @override
   Widget build(BuildContext context) {
-    // Future.delayed(Duration(seconds: 2), () => myDialog(context));
+    Future.delayed(Duration(seconds: 2), () => myDialog(context));
     final user = Provider.of<UserProvider>(context, listen: false).user;
     return Scaffold(
       body: SafeArea(
